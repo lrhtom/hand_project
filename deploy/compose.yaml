@@ -1,0 +1,29 @@
+name: handstudio
+services:
+  cache:
+    image: redis:8-alpine
+    restart: unless-stopped
+    environment:
+      HAND_QUEUE_SECRET: ${HAND_QUEUE_SECRET:?Set HAND_QUEUE_SECRET}
+    command: [sh, -c, 'exec redis-server --requirepass "$$HAND_QUEUE_SECRET" --save "" --appendonly no --maxmemory 64mb --maxmemory-policy allkeys-lru']
+    ports: ["127.0.0.1:33728:6379"]
+    tmpfs: ["/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "REDISCLI_AUTH=$$HAND_QUEUE_SECRET redis-cli ping | grep PONG"]
+      interval: 4s
+      retries: 25
+  broker:
+    image: rabbitmq:4
+    restart: unless-stopped
+    hostname: hand-broker
+    environment:
+      RABBITMQ_DEFAULT_USER: studio
+      RABBITMQ_DEFAULT_PASS: ${HAND_QUEUE_SECRET:?Set HAND_QUEUE_SECRET}
+      RABBITMQ_DEFAULT_VHOST: studio
+    ports: ["127.0.0.1:33729:5672"]
+    tmpfs: ["/var/lib/rabbitmq"]
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "check_running"]
+      interval: 5s
+      retries: 24
+      timeout: 10s

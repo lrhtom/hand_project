@@ -1,0 +1,13 @@
+{$HAND_PUBLIC_HOST} {
+    encode gzip zstd
+    request_body {
+        max_size 4MB
+    }
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy same-origin
+        Permissions-Policy "camera=(self), microphone=()"
+        X-Frame-Options DENY
+    }
+    reverse_proxy 127.0.0.1:8727
+}

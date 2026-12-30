@@ -1,0 +1,7 @@
+{
+  "name": "hand-studio-2027",
+  "private": true,
+  "scripts": {
+    "start": "powershell.exe -NoLogo -NoProfile -File ./start-hand.ps1"
+  }
+}

@@ -1,0 +1,1342 @@
+{
+  "digits": [
+    {
+      "id": "digit-0",
+      "mode": "numbers",
+      "expected": "0",
+      "number": 0,
+      "label": {
+        "zh-CN": "数字 0",
+        "en": "Digit 0"
+      },
+      "instructions": {
+        "zh-CN": "五指指尖弯曲聚拢碰触拇指指尖，呈 O 形。",
+        "en": "Curve all fingers to meet your thumb tip in an O shape."
+      }
+    },
+    {
+      "id": "digit-1",
+      "mode": "numbers",
+      "expected": "1",
+      "number": 1,
+      "label": {
+        "zh-CN": "数字 1",
+        "en": "Digit 1"
+      },
+      "instructions": {
+        "zh-CN": "仅伸出食指，其余手指弯曲。",
+        "en": "Extend only your index finger and curl the other fingers."
+      }
+    },
+    {
+      "id": "digit-2",
+      "mode": "numbers",
+      "expected": "2",
+      "number": 2,
+      "label": {
+        "zh-CN": "数字 2",
+        "en": "Digit 2"
+      },
+      "instructions": {
+        "zh-CN": "伸出食指和中指，其余手指弯曲。",
+        "en": "Extend your index and middle fingers and curl the others."
+      }
+    },
+    {
+      "id": "digit-3",
+      "mode": "numbers",
+      "expected": "3",
+      "number": 3,
+      "label": {
+        "zh-CN": "数字 3",
+        "en": "Digit 3"
+      },
+      "instructions": {
+        "zh-CN": "伸出拇指、食指和中指，弯曲无名指和小指。",
+        "en": "Extend your thumb, index and middle fingers; curl ring and little fingers."
+      }
+    },
+    {
+      "id": "digit-4",
+      "mode": "numbers",
+      "expected": "4",
+      "number": 4,
+      "label": {
+        "zh-CN": "数字 4",
+        "en": "Digit 4"
+      },
+      "instructions": {
+        "zh-CN": "伸出四根手指，将拇指收拢在掌心一侧。",
+        "en": "Extend four fingers and tuck your thumb toward your palm."
+      }
+    },
+    {
+      "id": "digit-5",
+      "mode": "numbers",
+      "expected": "5",
+      "number": 5,
+      "label": {
+        "zh-CN": "数字 5",
+        "en": "Digit 5"
+      },
+      "instructions": {
+        "zh-CN": "张开手掌，伸出五根手指。",
+        "en": "Open your palm and spread all five fingers."
+      }
+    },
+    {
+      "id": "digit-6",
+      "mode": "numbers",
+      "expected": "6",
+      "number": 6,
+      "label": {
+        "zh-CN": "数字 6",
+        "en": "Digit 6"
+      },
+      "instructions": {
+        "zh-CN": "小指弯曲碰触拇指指尖，其余三指伸直。",
+        "en": "Touch your little fingertip to your thumb while keeping the other three fingers up."
+      }
+    },
+    {
+      "id": "digit-7",
+      "mode": "numbers",
+      "expected": "7",
+      "number": 7,
+      "label": {
+        "zh-CN": "数字 7",
+        "en": "Digit 7"
+      },
+      "instructions": {
+        "zh-CN": "无名指弯曲碰触拇指指尖，其余三指伸直。",
+        "en": "Touch your ring fingertip to your thumb while keeping the other three fingers up."
+      }
+    },
+    {
+      "id": "digit-8",
+      "mode": "numbers",
+      "expected": "8",
+      "number": 8,
+      "label": {
+        "zh-CN": "数字 8",
+        "en": "Digit 8"
+      },
+      "instructions": {
+        "zh-CN": "中指弯曲碰触拇指指尖，其余三指伸直。",
+        "en": "Touch your middle fingertip to your thumb while keeping the other three fingers up."
+      }
+    },
+    {
+      "id": "digit-9",
+      "mode": "numbers",
+      "expected": "9",
+      "number": 9,
+      "label": {
+        "zh-CN": "数字 9",
+        "en": "Digit 9"
+      },
+      "instructions": {
+        "zh-CN": "食指弯曲碰触拇指指尖，中指、无名指与小指伸直。",
+        "en": "Touch your index fingertip to your thumb while extending middle, ring, and little fingers."
+      }
+    }
+  ],
+  "facts": [
+    {
+      "zh-CN": "手语并非全球通用。美式手语（ASL）和英国手语（BSL）是不同的语言。",
+      "en": "Sign language is not universal. American Sign Language and British Sign Language are different languages."
+    },
+    {
+      "zh-CN": "面部表情在 ASL 中可以承担语法功能，而不仅仅是表达情绪。",
+      "en": "Facial expressions can serve grammatical functions in ASL, in addition to showing emotion."
+    },
+    {
+      "zh-CN": "使用手势时，手型、位置、朝向和动作都会影响表达。",
+      "en": "Handshape, location, palm orientation and movement all matter in signing."
+    },
+    {
+      "zh-CN": "与失聪者交流时，可以先在对方视线内友好挥手，引起注意。",
+      "en": "A friendly wave within someone’s field of vision can help get their attention."
+    },
+    {
+      "zh-CN": "手指拼写常用来拼写专有名词，也可以帮助澄清不熟悉的词。",
+      "en": "Fingerspelling is often used for proper names and can clarify unfamiliar words."
+    },
+    {
+      "zh-CN": "手语也有地域变体。遇到不同手势时，可以先询问对方习惯的表达。",
+      "en": "Sign languages have regional variation. Ask which form someone uses if you see an unfamiliar sign."
+    }
+  ],
+  "questions": [
+    {
+      "id": "one-0",
+      "topic": "numbers",
+      "prompt": {
+        "zh-CN": "哪个手势表示“一”？",
+        "en": "Which description matches “One”?"
+      },
+      "options": [
+        {
+          "zh-CN": "仅伸出食指，其余手指弯曲。",
+          "en": "Extend only your index finger and curl the other fingers."
+        },
+        {
+          "zh-CN": "伸出食指和中指，其余手指弯曲。",
+          "en": "Extend your index and middle fingers and curl the others."
+        },
+        {
+          "zh-CN": "伸出拇指、食指和中指，弯曲无名指和小指。",
+          "en": "Extend your thumb, index and middle fingers. Curl your ring and little fingers."
+        },
+        {
+          "zh-CN": "伸出四根手指，将拇指收拢在掌心一侧。",
+          "en": "Extend four fingers and tuck your thumb toward the palm."
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "zh-CN": "仅伸出食指，其余手指弯曲。",
+        "en": "Extend only your index finger and curl the other fingers."
+      }
+    },
+    {
+      "id": "one-1",
+      "topic": "numbers",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 仅伸出食指，其余手指弯曲。",
+        "en": "Which sign is described here? Extend only your index finger and curl the other fingers."
+      },
+      "options": [
+        {
+          "zh-CN": "四",
+          "en": "Four"
+        },
+        {
+          "zh-CN": "一",
+          "en": "One"
+        },
+        {
+          "zh-CN": "二",
+          "en": "Two"
+        },
+        {
+          "zh-CN": "三",
+          "en": "Three"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "zh-CN": "仅伸出食指，其余手指弯曲。",
+        "en": "Extend only your index finger and curl the other fingers."
+      }
+    },
+    {
+      "id": "two-0",
+      "topic": "numbers",
+      "prompt": {
+        "zh-CN": "哪个手势表示“二”？",
+        "en": "Which description matches “Two”?"
+      },
+      "options": [
+        {
+          "zh-CN": "伸出四根手指，将拇指收拢在掌心一侧。",
+          "en": "Extend four fingers and tuck your thumb toward the palm."
+        },
+        {
+          "zh-CN": "伸出食指和中指，其余手指弯曲。",
+          "en": "Extend your index and middle fingers and curl the others."
+        },
+        {
+          "zh-CN": "仅伸出食指，其余手指弯曲。",
+          "en": "Extend only your index finger and curl the other fingers."
+        },
+        {
+          "zh-CN": "伸出拇指、食指和中指，弯曲无名指和小指。",
+          "en": "Extend your thumb, index and middle fingers. Curl your ring and little fingers."
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "zh-CN": "伸出食指和中指，其余手指弯曲。",
+        "en": "Extend your index and middle fingers and curl the others."
+      }
+    },
+    {
+      "id": "two-1",
+      "topic": "numbers",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 伸出食指和中指，其余手指弯曲。",
+        "en": "Which sign is described here? Extend your index and middle fingers and curl the others."
+      },
+      "options": [
+        {
+          "zh-CN": "三",
+          "en": "Three"
+        },
+        {
+          "zh-CN": "四",
+          "en": "Four"
+        },
+        {
+          "zh-CN": "二",
+          "en": "Two"
+        },
+        {
+          "zh-CN": "一",
+          "en": "One"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "zh-CN": "伸出食指和中指，其余手指弯曲。",
+        "en": "Extend your index and middle fingers and curl the others."
+      }
+    },
+    {
+      "id": "three-0",
+      "topic": "numbers",
+      "prompt": {
+        "zh-CN": "哪个手势表示“三”？",
+        "en": "Which description matches “Three”?"
+      },
+      "options": [
+        {
+          "zh-CN": "伸出食指和中指，其余手指弯曲。",
+          "en": "Extend your index and middle fingers and curl the others."
+        },
+        {
+          "zh-CN": "伸出四根手指，将拇指收拢在掌心一侧。",
+          "en": "Extend four fingers and tuck your thumb toward the palm."
+        },
+        {
+          "zh-CN": "伸出拇指、食指和中指，弯曲无名指和小指。",
+          "en": "Extend your thumb, index and middle fingers. Curl your ring and little fingers."
+        },
+        {
+          "zh-CN": "仅伸出食指，其余手指弯曲。",
+          "en": "Extend only your index finger and curl the other fingers."
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "zh-CN": "伸出拇指、食指和中指，弯曲无名指和小指。",
+        "en": "Extend your thumb, index and middle fingers. Curl your ring and little fingers."
+      }
+    },
+    {
+      "id": "three-1",
+      "topic": "numbers",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 伸出拇指、食指和中指，弯曲无名指和小指。",
+        "en": "Which sign is described here? Extend your thumb, index and middle fingers. Curl your ring and little fingers."
+      },
+      "options": [
+        {
+          "zh-CN": "一",
+          "en": "One"
+        },
+        {
+          "zh-CN": "二",
+          "en": "Two"
+        },
+        {
+          "zh-CN": "四",
+          "en": "Four"
+        },
+        {
+          "zh-CN": "三",
+          "en": "Three"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "zh-CN": "伸出拇指、食指和中指，弯曲无名指和小指。",
+        "en": "Extend your thumb, index and middle fingers. Curl your ring and little fingers."
+      }
+    },
+    {
+      "id": "four-0",
+      "topic": "numbers",
+      "prompt": {
+        "zh-CN": "哪个手势表示“四”？",
+        "en": "Which description matches “Four”?"
+      },
+      "options": [
+        {
+          "zh-CN": "仅伸出食指，其余手指弯曲。",
+          "en": "Extend only your index finger and curl the other fingers."
+        },
+        {
+          "zh-CN": "伸出食指和中指，其余手指弯曲。",
+          "en": "Extend your index and middle fingers and curl the others."
+        },
+        {
+          "zh-CN": "伸出拇指、食指和中指，弯曲无名指和小指。",
+          "en": "Extend your thumb, index and middle fingers. Curl your ring and little fingers."
+        },
+        {
+          "zh-CN": "伸出四根手指，将拇指收拢在掌心一侧。",
+          "en": "Extend four fingers and tuck your thumb toward the palm."
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "zh-CN": "伸出四根手指，将拇指收拢在掌心一侧。",
+        "en": "Extend four fingers and tuck your thumb toward the palm."
+      }
+    },
+    {
+      "id": "four-1",
+      "topic": "numbers",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 伸出四根手指，将拇指收拢在掌心一侧。",
+        "en": "Which sign is described here? Extend four fingers and tuck your thumb toward the palm."
+      },
+      "options": [
+        {
+          "zh-CN": "四",
+          "en": "Four"
+        },
+        {
+          "zh-CN": "一",
+          "en": "One"
+        },
+        {
+          "zh-CN": "二",
+          "en": "Two"
+        },
+        {
+          "zh-CN": "三",
+          "en": "Three"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "zh-CN": "伸出四根手指，将拇指收拢在掌心一侧。",
+        "en": "Extend four fingers and tuck your thumb toward the palm."
+      }
+    },
+    {
+      "id": "five-0",
+      "topic": "numbers",
+      "prompt": {
+        "zh-CN": "哪个手势表示“五”？",
+        "en": "Which description matches “Five”?"
+      },
+      "options": [
+        {
+          "zh-CN": "张开手掌，伸出五根手指。",
+          "en": "Open your palm and spread all five fingers."
+        },
+        {
+          "zh-CN": "仅伸出食指，其余手指弯曲。",
+          "en": "Extend only your index finger and curl the other fingers."
+        },
+        {
+          "zh-CN": "伸出食指和中指，其余手指弯曲。",
+          "en": "Extend your index and middle fingers and curl the others."
+        },
+        {
+          "zh-CN": "伸出拇指、食指和中指，弯曲无名指和小指。",
+          "en": "Extend your thumb, index and middle fingers. Curl your ring and little fingers."
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "zh-CN": "张开手掌，伸出五根手指。",
+        "en": "Open your palm and spread all five fingers."
+      }
+    },
+    {
+      "id": "five-1",
+      "topic": "numbers",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 张开手掌，伸出五根手指。",
+        "en": "Which sign is described here? Open your palm and spread all five fingers."
+      },
+      "options": [
+        {
+          "zh-CN": "三",
+          "en": "Three"
+        },
+        {
+          "zh-CN": "五",
+          "en": "Five"
+        },
+        {
+          "zh-CN": "一",
+          "en": "One"
+        },
+        {
+          "zh-CN": "二",
+          "en": "Two"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "zh-CN": "张开手掌，伸出五根手指。",
+        "en": "Open your palm and spread all five fingers."
+      }
+    },
+    {
+      "id": "hello-0",
+      "topic": "greetings",
+      "prompt": {
+        "zh-CN": "哪个手势表示“你好”？",
+        "en": "Which description matches “Hello”?"
+      },
+      "options": [
+        {
+          "zh-CN": "轻握拳，在胸前画小圈。",
+          "en": "Make a loose fist and circle it against your chest."
+        },
+        {
+          "zh-CN": "将张开的手放到额头旁，向外移开，动作像简短的敬礼。",
+          "en": "Bring your open hand to the side of your forehead and move it outward like a short salute."
+        },
+        {
+          "zh-CN": "用并拢的指尖轻触下巴，再将手向前移开。",
+          "en": "Touch your chin with the fingertips of a flat hand, then move the hand forward."
+        },
+        {
+          "zh-CN": "张开一只手，将掌心放在胸前画圈。",
+          "en": "Lay a flat hand on your chest and move it in a circle."
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "zh-CN": "将张开的手放到额头旁，向外移开，动作像简短的敬礼。",
+        "en": "Bring your open hand to the side of your forehead and move it outward like a short salute."
+      }
+    },
+    {
+      "id": "hello-1",
+      "topic": "greetings",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 将张开的手放到额头旁，向外移开，动作像简短的敬礼。",
+        "en": "Which sign is described here? Bring your open hand to the side of your forehead and move it outward like a short salute."
+      },
+      "options": [
+        {
+          "zh-CN": "请",
+          "en": "Please"
+        },
+        {
+          "zh-CN": "对不起",
+          "en": "Sorry"
+        },
+        {
+          "zh-CN": "你好",
+          "en": "Hello"
+        },
+        {
+          "zh-CN": "谢谢",
+          "en": "Thank you"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "zh-CN": "将张开的手放到额头旁，向外移开，动作像简短的敬礼。",
+        "en": "Bring your open hand to the side of your forehead and move it outward like a short salute."
+      }
+    },
+    {
+      "id": "thanks-0",
+      "topic": "greetings",
+      "prompt": {
+        "zh-CN": "哪个手势表示“谢谢”？",
+        "en": "Which description matches “Thank you”?"
+      },
+      "options": [
+        {
+          "zh-CN": "张开一只手，将掌心放在胸前画圈。",
+          "en": "Lay a flat hand on your chest and move it in a circle."
+        },
+        {
+          "zh-CN": "轻握拳，在胸前画小圈。",
+          "en": "Make a loose fist and circle it against your chest."
+        },
+        {
+          "zh-CN": "用并拢的指尖轻触下巴，再将手向前移开。",
+          "en": "Touch your chin with the fingertips of a flat hand, then move the hand forward."
+        },
+        {
+          "zh-CN": "将张开的手放到额头旁，向外移开，动作像简短的敬礼。",
+          "en": "Bring your open hand to the side of your forehead and move it outward like a short salute."
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "zh-CN": "用并拢的指尖轻触下巴，再将手向前移开。",
+        "en": "Touch your chin with the fingertips of a flat hand, then move the hand forward."
+      }
+    },
+    {
+      "id": "thanks-1",
+      "topic": "greetings",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 用并拢的指尖轻触下巴，再将手向前移开。",
+        "en": "Which sign is described here? Touch your chin with the fingertips of a flat hand, then move the hand forward."
+      },
+      "options": [
+        {
+          "zh-CN": "你好",
+          "en": "Hello"
+        },
+        {
+          "zh-CN": "请",
+          "en": "Please"
+        },
+        {
+          "zh-CN": "对不起",
+          "en": "Sorry"
+        },
+        {
+          "zh-CN": "谢谢",
+          "en": "Thank you"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "zh-CN": "用并拢的指尖轻触下巴，再将手向前移开。",
+        "en": "Touch your chin with the fingertips of a flat hand, then move the hand forward."
+      }
+    },
+    {
+      "id": "please-0",
+      "topic": "greetings",
+      "prompt": {
+        "zh-CN": "哪个手势表示“请”？",
+        "en": "Which description matches “Please”?"
+      },
+      "options": [
+        {
+          "zh-CN": "将张开的手放到额头旁，向外移开，动作像简短的敬礼。",
+          "en": "Bring your open hand to the side of your forehead and move it outward like a short salute."
+        },
+        {
+          "zh-CN": "用并拢的指尖轻触下巴，再将手向前移开。",
+          "en": "Touch your chin with the fingertips of a flat hand, then move the hand forward."
+        },
+        {
+          "zh-CN": "轻握拳，在胸前画小圈。",
+          "en": "Make a loose fist and circle it against your chest."
+        },
+        {
+          "zh-CN": "张开一只手，将掌心放在胸前画圈。",
+          "en": "Lay a flat hand on your chest and move it in a circle."
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "zh-CN": "张开一只手，将掌心放在胸前画圈。",
+        "en": "Lay a flat hand on your chest and move it in a circle."
+      }
+    },
+    {
+      "id": "please-1",
+      "topic": "greetings",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 张开一只手，将掌心放在胸前画圈。",
+        "en": "Which sign is described here? Lay a flat hand on your chest and move it in a circle."
+      },
+      "options": [
+        {
+          "zh-CN": "请",
+          "en": "Please"
+        },
+        {
+          "zh-CN": "你好",
+          "en": "Hello"
+        },
+        {
+          "zh-CN": "谢谢",
+          "en": "Thank you"
+        },
+        {
+          "zh-CN": "对不起",
+          "en": "Sorry"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "zh-CN": "张开一只手，将掌心放在胸前画圈。",
+        "en": "Lay a flat hand on your chest and move it in a circle."
+      }
+    },
+    {
+      "id": "sorry-0",
+      "topic": "greetings",
+      "prompt": {
+        "zh-CN": "哪个手势表示“对不起”？",
+        "en": "Which description matches “Sorry”?"
+      },
+      "options": [
+        {
+          "zh-CN": "轻握拳，在胸前画小圈。",
+          "en": "Make a loose fist and circle it against your chest."
+        },
+        {
+          "zh-CN": "将张开的手放到额头旁，向外移开，动作像简短的敬礼。",
+          "en": "Bring your open hand to the side of your forehead and move it outward like a short salute."
+        },
+        {
+          "zh-CN": "用并拢的指尖轻触下巴，再将手向前移开。",
+          "en": "Touch your chin with the fingertips of a flat hand, then move the hand forward."
+        },
+        {
+          "zh-CN": "张开一只手，将掌心放在胸前画圈。",
+          "en": "Lay a flat hand on your chest and move it in a circle."
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "zh-CN": "轻握拳，在胸前画小圈。",
+        "en": "Make a loose fist and circle it against your chest."
+      }
+    },
+    {
+      "id": "sorry-1",
+      "topic": "greetings",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 轻握拳，在胸前画小圈。",
+        "en": "Which sign is described here? Make a loose fist and circle it against your chest."
+      },
+      "options": [
+        {
+          "zh-CN": "请",
+          "en": "Please"
+        },
+        {
+          "zh-CN": "对不起",
+          "en": "Sorry"
+        },
+        {
+          "zh-CN": "你好",
+          "en": "Hello"
+        },
+        {
+          "zh-CN": "谢谢",
+          "en": "Thank you"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "zh-CN": "轻握拳，在胸前画小圈。",
+        "en": "Make a loose fist and circle it against your chest."
+      }
+    },
+    {
+      "id": "bye-0",
+      "topic": "greetings",
+      "prompt": {
+        "zh-CN": "哪个手势表示“再见”？",
+        "en": "Which description matches “Goodbye”?"
+      },
+      "options": [
+        {
+          "zh-CN": "张开一只手，将掌心放在胸前画圈。",
+          "en": "Lay a flat hand on your chest and move it in a circle."
+        },
+        {
+          "zh-CN": "举起张开的手，弯曲再伸直四根手指，做挥别动作。",
+          "en": "Raise an open hand and bend and straighten the four fingers in a farewell wave."
+        },
+        {
+          "zh-CN": "将张开的手放到额头旁，向外移开，动作像简短的敬礼。",
+          "en": "Bring your open hand to the side of your forehead and move it outward like a short salute."
+        },
+        {
+          "zh-CN": "用并拢的指尖轻触下巴，再将手向前移开。",
+          "en": "Touch your chin with the fingertips of a flat hand, then move the hand forward."
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "zh-CN": "举起张开的手，弯曲再伸直四根手指，做挥别动作。",
+        "en": "Raise an open hand and bend and straighten the four fingers in a farewell wave."
+      }
+    },
+    {
+      "id": "bye-1",
+      "topic": "greetings",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 举起张开的手，弯曲再伸直四根手指，做挥别动作。",
+        "en": "Which sign is described here? Raise an open hand and bend and straighten the four fingers in a farewell wave."
+      },
+      "options": [
+        {
+          "zh-CN": "谢谢",
+          "en": "Thank you"
+        },
+        {
+          "zh-CN": "请",
+          "en": "Please"
+        },
+        {
+          "zh-CN": "再见",
+          "en": "Goodbye"
+        },
+        {
+          "zh-CN": "你好",
+          "en": "Hello"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "zh-CN": "举起张开的手，弯曲再伸直四根手指，做挥别动作。",
+        "en": "Raise an open hand and bend and straighten the four fingers in a farewell wave."
+      }
+    },
+    {
+      "id": "help-0",
+      "topic": "conversation",
+      "prompt": {
+        "zh-CN": "哪个手势表示“帮助”？",
+        "en": "Which description matches “Help”?"
+      },
+      "options": [
+        {
+          "zh-CN": "握拳后以手腕带动拳头前后点动，像点头。",
+          "en": "Make a fist and nod it at the wrist, like a nodding head."
+        },
+        {
+          "zh-CN": "用食指和中指一起碰拇指，像合上小嘴。",
+          "en": "Bring your index and middle fingers together to tap your thumb, like a closing mouth."
+        },
+        {
+          "zh-CN": "一只手做竖起拇指的拳形，放在另一只张开的掌心上，然后双手一起抬起。",
+          "en": "Place a fist with the thumb up on the palm of your other hand, then lift both hands together."
+        },
+        {
+          "zh-CN": "将一只略弯的手向前翻动，使指尖落在另一只张开的掌心。",
+          "en": "Move your slightly bent hand forward so its fingertips touch your other open palm."
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "zh-CN": "一只手做竖起拇指的拳形，放在另一只张开的掌心上，然后双手一起抬起。",
+        "en": "Place a fist with the thumb up on the palm of your other hand, then lift both hands together."
+      }
+    },
+    {
+      "id": "help-1",
+      "topic": "conversation",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 一只手做竖起拇指的拳形，放在另一只张开的掌心上，然后双手一起抬起。",
+        "en": "Which sign is described here? Place a fist with the thumb up on the palm of your other hand, then lift both hands together."
+      },
+      "options": [
+        {
+          "zh-CN": "再说一次",
+          "en": "Again"
+        },
+        {
+          "zh-CN": "是",
+          "en": "Yes"
+        },
+        {
+          "zh-CN": "不",
+          "en": "No"
+        },
+        {
+          "zh-CN": "帮助",
+          "en": "Help"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "zh-CN": "一只手做竖起拇指的拳形，放在另一只张开的掌心上，然后双手一起抬起。",
+        "en": "Place a fist with the thumb up on the palm of your other hand, then lift both hands together."
+      }
+    },
+    {
+      "id": "again-0",
+      "topic": "conversation",
+      "prompt": {
+        "zh-CN": "哪个手势表示“再说一次”？",
+        "en": "Which description matches “Again”?"
+      },
+      "options": [
+        {
+          "zh-CN": "一只手做竖起拇指的拳形，放在另一只张开的掌心上，然后双手一起抬起。",
+          "en": "Place a fist with the thumb up on the palm of your other hand, then lift both hands together."
+        },
+        {
+          "zh-CN": "握拳后以手腕带动拳头前后点动，像点头。",
+          "en": "Make a fist and nod it at the wrist, like a nodding head."
+        },
+        {
+          "zh-CN": "用食指和中指一起碰拇指，像合上小嘴。",
+          "en": "Bring your index and middle fingers together to tap your thumb, like a closing mouth."
+        },
+        {
+          "zh-CN": "将一只略弯的手向前翻动，使指尖落在另一只张开的掌心。",
+          "en": "Move your slightly bent hand forward so its fingertips touch your other open palm."
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "zh-CN": "将一只略弯的手向前翻动，使指尖落在另一只张开的掌心。",
+        "en": "Move your slightly bent hand forward so its fingertips touch your other open palm."
+      }
+    },
+    {
+      "id": "again-1",
+      "topic": "conversation",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 将一只略弯的手向前翻动，使指尖落在另一只张开的掌心。",
+        "en": "Which sign is described here? Move your slightly bent hand forward so its fingertips touch your other open palm."
+      },
+      "options": [
+        {
+          "zh-CN": "再说一次",
+          "en": "Again"
+        },
+        {
+          "zh-CN": "帮助",
+          "en": "Help"
+        },
+        {
+          "zh-CN": "是",
+          "en": "Yes"
+        },
+        {
+          "zh-CN": "不",
+          "en": "No"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "zh-CN": "将一只略弯的手向前翻动，使指尖落在另一只张开的掌心。",
+        "en": "Move your slightly bent hand forward so its fingertips touch your other open palm."
+      }
+    },
+    {
+      "id": "yes-0",
+      "topic": "conversation",
+      "prompt": {
+        "zh-CN": "哪个手势表示“是”？",
+        "en": "Which description matches “Yes”?"
+      },
+      "options": [
+        {
+          "zh-CN": "握拳后以手腕带动拳头前后点动，像点头。",
+          "en": "Make a fist and nod it at the wrist, like a nodding head."
+        },
+        {
+          "zh-CN": "一只手做竖起拇指的拳形，放在另一只张开的掌心上，然后双手一起抬起。",
+          "en": "Place a fist with the thumb up on the palm of your other hand, then lift both hands together."
+        },
+        {
+          "zh-CN": "将一只略弯的手向前翻动，使指尖落在另一只张开的掌心。",
+          "en": "Move your slightly bent hand forward so its fingertips touch your other open palm."
+        },
+        {
+          "zh-CN": "用食指和中指一起碰拇指，像合上小嘴。",
+          "en": "Bring your index and middle fingers together to tap your thumb, like a closing mouth."
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "zh-CN": "握拳后以手腕带动拳头前后点动，像点头。",
+        "en": "Make a fist and nod it at the wrist, like a nodding head."
+      }
+    },
+    {
+      "id": "yes-1",
+      "topic": "conversation",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 握拳后以手腕带动拳头前后点动，像点头。",
+        "en": "Which sign is described here? Make a fist and nod it at the wrist, like a nodding head."
+      },
+      "options": [
+        {
+          "zh-CN": "不",
+          "en": "No"
+        },
+        {
+          "zh-CN": "是",
+          "en": "Yes"
+        },
+        {
+          "zh-CN": "帮助",
+          "en": "Help"
+        },
+        {
+          "zh-CN": "再说一次",
+          "en": "Again"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "zh-CN": "握拳后以手腕带动拳头前后点动，像点头。",
+        "en": "Make a fist and nod it at the wrist, like a nodding head."
+      }
+    },
+    {
+      "id": "no-0",
+      "topic": "conversation",
+      "prompt": {
+        "zh-CN": "哪个手势表示“不”？",
+        "en": "Which description matches “No”?"
+      },
+      "options": [
+        {
+          "zh-CN": "握拳后以手腕带动拳头前后点动，像点头。",
+          "en": "Make a fist and nod it at the wrist, like a nodding head."
+        },
+        {
+          "zh-CN": "用食指和中指一起碰拇指，像合上小嘴。",
+          "en": "Bring your index and middle fingers together to tap your thumb, like a closing mouth."
+        },
+        {
+          "zh-CN": "一只手做竖起拇指的拳形，放在另一只张开的掌心上，然后双手一起抬起。",
+          "en": "Place a fist with the thumb up on the palm of your other hand, then lift both hands together."
+        },
+        {
+          "zh-CN": "将一只略弯的手向前翻动，使指尖落在另一只张开的掌心。",
+          "en": "Move your slightly bent hand forward so its fingertips touch your other open palm."
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "zh-CN": "用食指和中指一起碰拇指，像合上小嘴。",
+        "en": "Bring your index and middle fingers together to tap your thumb, like a closing mouth."
+      }
+    },
+    {
+      "id": "no-1",
+      "topic": "conversation",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 用食指和中指一起碰拇指，像合上小嘴。",
+        "en": "Which sign is described here? Bring your index and middle fingers together to tap your thumb, like a closing mouth."
+      },
+      "options": [
+        {
+          "zh-CN": "再说一次",
+          "en": "Again"
+        },
+        {
+          "zh-CN": "是",
+          "en": "Yes"
+        },
+        {
+          "zh-CN": "不",
+          "en": "No"
+        },
+        {
+          "zh-CN": "帮助",
+          "en": "Help"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "zh-CN": "用食指和中指一起碰拇指，像合上小嘴。",
+        "en": "Bring your index and middle fingers together to tap your thumb, like a closing mouth."
+      }
+    },
+    {
+      "id": "understand-0",
+      "topic": "conversation",
+      "prompt": {
+        "zh-CN": "哪个手势表示“明白”？",
+        "en": "Which description matches “Understand”?"
+      },
+      "options": [
+        {
+          "zh-CN": "将一只略弯的手向前翻动，使指尖落在另一只张开的掌心。",
+          "en": "Move your slightly bent hand forward so its fingertips touch your other open palm."
+        },
+        {
+          "zh-CN": "握拳后以手腕带动拳头前后点动，像点头。",
+          "en": "Make a fist and nod it at the wrist, like a nodding head."
+        },
+        {
+          "zh-CN": "在额头附近迅速伸出弯曲的食指。",
+          "en": "Flick a curled index finger upward near your forehead."
+        },
+        {
+          "zh-CN": "一只手做竖起拇指的拳形，放在另一只张开的掌心上，然后双手一起抬起。",
+          "en": "Place a fist with the thumb up on the palm of your other hand, then lift both hands together."
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "zh-CN": "在额头附近迅速伸出弯曲的食指。",
+        "en": "Flick a curled index finger upward near your forehead."
+      }
+    },
+    {
+      "id": "understand-1",
+      "topic": "conversation",
+      "prompt": {
+        "zh-CN": "这个描述是哪一个手势？ 在额头附近迅速伸出弯曲的食指。",
+        "en": "Which sign is described here? Flick a curled index finger upward near your forehead."
+      },
+      "options": [
+        {
+          "zh-CN": "帮助",
+          "en": "Help"
+        },
+        {
+          "zh-CN": "再说一次",
+          "en": "Again"
+        },
+        {
+          "zh-CN": "是",
+          "en": "Yes"
+        },
+        {
+          "zh-CN": "明白",
+          "en": "Understand"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "zh-CN": "在额头附近迅速伸出弯曲的食指。",
+        "en": "Flick a curled index finger upward near your forehead."
+      }
+    }
+  ],
+  "topics": [
+    {
+      "id": "numbers",
+      "signLanguage": "ASL",
+      "title": {
+        "zh-CN": "数字 1–5",
+        "en": "Numbers 1–5"
+      },
+      "intro": {
+        "zh-CN": "观察每个数字伸出的手指。数字 3 使用拇指、食指和中指。",
+        "en": "Watch which fingers extend for each number. Three uses the thumb, index and middle fingers."
+      }
+    },
+    {
+      "id": "greetings",
+      "signLanguage": "ASL",
+      "title": {
+        "zh-CN": "问候与礼貌",
+        "en": "Greetings and courtesy"
+      },
+      "intro": {
+        "zh-CN": "练习常见的问候语与礼貌表达。先慢速练习完整动作。",
+        "en": "Practice everyday greetings and courtesy. Start with the complete movement at a slow pace."
+      }
+    },
+    {
+      "id": "conversation",
+      "signLanguage": "ASL",
+      "title": {
+        "zh-CN": "发起交流",
+        "en": "Starting a conversation"
+      },
+      "intro": {
+        "zh-CN": "学习如何引起注意，以及在不确定时请求重复。",
+        "en": "Learn how to get attention and ask for repetition when you are unsure."
+      }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "one",
+      "topic": "numbers",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "一",
+        "en": "One"
+      },
+      "instructions": {
+        "zh-CN": "仅伸出食指，其余手指弯曲。",
+        "en": "Extend only your index finger and curl the other fingers."
+      },
+      "number": 1
+    },
+    {
+      "id": "two",
+      "topic": "numbers",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "二",
+        "en": "Two"
+      },
+      "instructions": {
+        "zh-CN": "伸出食指和中指，其余手指弯曲。",
+        "en": "Extend your index and middle fingers and curl the others."
+      },
+      "number": 2
+    },
+    {
+      "id": "three",
+      "topic": "numbers",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "三",
+        "en": "Three"
+      },
+      "instructions": {
+        "zh-CN": "伸出拇指、食指和中指，弯曲无名指和小指。",
+        "en": "Extend your thumb, index and middle fingers. Curl your ring and little fingers."
+      },
+      "number": 3
+    },
+    {
+      "id": "four",
+      "topic": "numbers",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "四",
+        "en": "Four"
+      },
+      "instructions": {
+        "zh-CN": "伸出四根手指，将拇指收拢在掌心一侧。",
+        "en": "Extend four fingers and tuck your thumb toward the palm."
+      },
+      "number": 4
+    },
+    {
+      "id": "five",
+      "topic": "numbers",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "五",
+        "en": "Five"
+      },
+      "instructions": {
+        "zh-CN": "张开手掌，伸出五根手指。",
+        "en": "Open your palm and spread all five fingers."
+      },
+      "number": 5
+    },
+    {
+      "id": "hello",
+      "topic": "greetings",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "你好",
+        "en": "Hello"
+      },
+      "instructions": {
+        "zh-CN": "将张开的手放到额头旁，向外移开，动作像简短的敬礼。",
+        "en": "Bring your open hand to the side of your forehead and move it outward like a short salute."
+      }
+    },
+    {
+      "id": "thanks",
+      "topic": "greetings",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "谢谢",
+        "en": "Thank you"
+      },
+      "instructions": {
+        "zh-CN": "用并拢的指尖轻触下巴，再将手向前移开。",
+        "en": "Touch your chin with the fingertips of a flat hand, then move the hand forward."
+      }
+    },
+    {
+      "id": "please",
+      "topic": "greetings",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "请",
+        "en": "Please"
+      },
+      "instructions": {
+        "zh-CN": "张开一只手，将掌心放在胸前画圈。",
+        "en": "Lay a flat hand on your chest and move it in a circle."
+      }
+    },
+    {
+      "id": "sorry",
+      "topic": "greetings",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "对不起",
+        "en": "Sorry"
+      },
+      "instructions": {
+        "zh-CN": "轻握拳，在胸前画小圈。",
+        "en": "Make a loose fist and circle it against your chest."
+      }
+    },
+    {
+      "id": "bye",
+      "topic": "greetings",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "再见",
+        "en": "Goodbye"
+      },
+      "instructions": {
+        "zh-CN": "举起张开的手，弯曲再伸直四根手指，做挥别动作。",
+        "en": "Raise an open hand and bend and straighten the four fingers in a farewell wave."
+      }
+    },
+    {
+      "id": "help",
+      "topic": "conversation",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "帮助",
+        "en": "Help"
+      },
+      "instructions": {
+        "zh-CN": "一只手做竖起拇指的拳形，放在另一只张开的掌心上，然后双手一起抬起。",
+        "en": "Place a fist with the thumb up on the palm of your other hand, then lift both hands together."
+      }
+    },
+    {
+      "id": "again",
+      "topic": "conversation",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "再说一次",
+        "en": "Again"
+      },
+      "instructions": {
+        "zh-CN": "将一只略弯的手向前翻动，使指尖落在另一只张开的掌心。",
+        "en": "Move your slightly bent hand forward so its fingertips touch your other open palm."
+      }
+    },
+    {
+      "id": "yes",
+      "topic": "conversation",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "是",
+        "en": "Yes"
+      },
+      "instructions": {
+        "zh-CN": "握拳后以手腕带动拳头前后点动，像点头。",
+        "en": "Make a fist and nod it at the wrist, like a nodding head."
+      }
+    },
+    {
+      "id": "no",
+      "topic": "conversation",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "不",
+        "en": "No"
+      },
+      "instructions": {
+        "zh-CN": "用食指和中指一起碰拇指，像合上小嘴。",
+        "en": "Bring your index and middle fingers together to tap your thumb, like a closing mouth."
+      }
+    },
+    {
+      "id": "understand",
+      "topic": "conversation",
+      "signLanguage": "ASL",
+      "label": {
+        "zh-CN": "明白",
+        "en": "Understand"
+      },
+      "instructions": {
+        "zh-CN": "在额头附近迅速伸出弯曲的食指。",
+        "en": "Flick a curled index finger upward near your forehead."
+      }
+    }
+  ]
+}

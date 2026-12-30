@@ -1,0 +1,9 @@
+services:
+  cache:
+    tmpfs: !reset []
+    volumes:
+      - ../data/redis:/data
+  broker:
+    tmpfs: !reset []
+    volumes:
+      - ../data/rabbitmq:/var/lib/rabbitmq
